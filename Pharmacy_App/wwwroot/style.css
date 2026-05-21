@@ -1,0 +1,26 @@
+﻿body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 10px;
+}
+
+.expiry-warning {
+    background-color: red;
+    color: white;
+}
+
+.low-stock {
+    background-color: yellow;
+}

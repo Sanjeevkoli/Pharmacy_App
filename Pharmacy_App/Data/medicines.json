@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "FullName": "abc",
+    "Notes": "asdf",
+    "ExpiryDate": "2026-05-13T00:00:00",
+    "Quantity": 2,
+    "Price": 233,
+    "Brand": "awd"
+  },
+  {
+    "Id": 2,
+    "FullName": "wd",
+    "Notes": "tcd",
+    "ExpiryDate": "2026-05-21T00:00:00",
+    "Quantity": 4,
+    "Price": 232,
+    "Brand": "ds"
+  },
+  {
+    "Id": 3,
+    "FullName": "gf",
+    "Notes": "vbc",
+    "ExpiryDate": "2026-03-12T00:00:00",
+    "Quantity": 3,
+    "Price": 654,
+    "Brand": "gdc"
+  },
+  {
+    "Id": 4,
+    "FullName": "abc",
+    "Notes": "ew",
+    "ExpiryDate": "2026-05-31T00:00:00",
+    "Quantity": 123,
+    "Price": 432,
+    "Brand": "dx"
+  }
+]
